@@ -48,7 +48,8 @@ A beautiful, responsive weather application that provides real-time weather info
 
 ## Screenshot
 
-![Weather App Screenshot](https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=beautiful%20weather%20app%20interface%20with%20purple%20gradient%20background%2C%20search%20box%2C%20temperature%20display%2C%20humidity%20wind%20pressure&image_size=square)
+<img width="440" height="528" alt="Screenshot 2026-06-22 112550" src="https://github.com/user-attachments/assets/2f73f41d-4961-412e-a326-9e2e484b8b6f" />
+
 
 ## Project Structure
 
